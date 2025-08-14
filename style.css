@@ -2,7 +2,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
-    background: url('/images/palm-2445107_640.jpg') no-repeat center center/cover;
+    background: url('images/palm-2445107_640.jpg') no-repeat center center/cover;
     color: #fff;
     height: 100vh;
     display: flex;
