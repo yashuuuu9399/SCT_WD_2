@@ -1,41 +1,32 @@
  Stopwatch Web Application ⏱️
 
 📌 Description
-An interactive and user-friendly stopwatch application built using **HTML**, **CSS**, and **JavaScript**.  
-It comes with a **neon dark theme**, lap time tracking, and precise time measurement.
+An interactive and user-friendly stopwatch application built using "HTML", "CSS", and "JavaScript".  
+It comes with a "neon dark theme", lap time tracking, and precise time measurement.
 
----
+ ✨ Features
 
-## ✨ Features
-- ⏯ **Start, Pause, and Reset** functionality
-- 🏁 **Lap time tracking**
-- 🎨 **Neon dark theme** for a modern look
-- 📱 **Responsive design** for mobile and desktop
+- ⏯ "Start, Pause, and Reset" functionality
+- 🏁 "Lap time tracking"
+- 🎨 "Neon dark theme" for a modern look
+- 📱 "Responsive design" for mobile and desktop
 - 🖼 Background images for an engaging interface
 
----
+ 🔗 Live Demo
 
-## 🔗 Live Demo
-https://yashuuuu9399.github.io/SCT_WD_2/  
 
----
 
-## 🛠 Technologies Used
+ 🛠 Technologies Used
 - HTML5
 - CSS3 (Neon theme & responsive layout)
 - JavaScript (Stopwatch logic & lap tracking)
 
 ---
 
-## 📖 How to Use
-1. Click **Start** to begin timing.
-2. Click **Lap** to record the current time without stopping the stopwatch.
-3. Click **Pause** to temporarily stop the timer.
-4. Click **Reset** to clear all recorded times and reset the stopwatch.
-
----
-
-## 👩‍💻 Author
-**Yashika Parihar**
+ 📖 How to Use
+1. Click "Start" to begin timing.
+2. Click "Lap" to record the current time without stopping the stopwatch.
+3. Click "Pause" to temporarily stop the timer.
+4. Click "Reset" to clear all recorded times and reset the stopwatch.
 
 📌 *Created as part of SkillCraft Technology Web Development Internship — Task 2*
