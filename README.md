@@ -12,9 +12,7 @@ It comes with a "neon dark theme", lap time tracking, and precise time measureme
 - 📱 "Responsive design" for mobile and desktop
 - 🖼 Background images for an engaging interface
 
- 🔗 Live Demo
-
-
+ 🔗 Live Demo - https://yashuuuu9399.github.io/SCT_WD_2/
 
  🛠 Technologies Used
 - HTML5
